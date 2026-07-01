@@ -1,0 +1,35 @@
+{
+  "root": true,
+  "env": {
+    "node": true,
+    "es2021": true
+  },
+  "extends": ["airbnb-base"],
+  "parserOptions": {
+    "ecmaVersion": 2021,
+    "sourceType": "script"
+  },
+  "rules": {
+    "no-console": "off",
+    "linebreak-style": "off",
+    "no-underscore-dangle": "off",
+    "consistent-return": "off",
+    "no-param-reassign": ["error", { "props": false }],
+    "max-len": "off",
+    "comma-dangle": "off",
+    "arrow-body-style": "off",
+    "object-curly-newline": "off",
+    "newline-per-chained-call": "off",
+    "import/no-extraneous-dependencies": ["error", { "devDependencies": ["test/**", "scripts/**"] }]
+  },
+  "overrides": [
+    {
+      "files": ["src/scripts/**", "scripts/**"],
+      "rules": {
+        "no-await-in-loop": "off",
+        "no-restricted-syntax": "off"
+      }
+    }
+  ],
+  "ignorePatterns": ["node_modules/", "database/", "databasecopy/", "uploads/"]
+}
